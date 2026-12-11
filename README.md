@@ -43,15 +43,15 @@ pkg install git python
 ```
 
 ```
-git clone https://github.com/kittensecteam/YOUR-REPO-NAME.git
+git clone https://github.com/kittensecteam/GOD-SCAN.git
 ```
 
 ```
-cd YOUR-REPO-NAME
+cd GOD-SCAN
 ```
 
 ```
-python3 stranger.py
+python3 GOD-SCAN.py
 ```
 
 > The first run takes a little longer because it installs the required packages. Open the link it prints (`http://127.0.0.1:8080`) in your browser.
